@@ -14,8 +14,8 @@ export function HowItWorks() {
       <SectionHeading
         eyebrow="Execution Pipeline"
         eyebrowClassName="text-secondary"
-        title="From Vulnerable to Bulletproof in 3 Steps"
-        description="A deterministic workflow engineered specifically for modern dev teams shipping AI code at maximum velocity."
+        title="From Upload to Findings in 3 Steps"
+        description="A deterministic workflow: ingest code, run custom Semgrep rules, and review the findings."
         id="how-it-works-title"
       />
 
@@ -32,11 +32,10 @@ export function HowItWorks() {
               </div>
             </div>
             <h3 className="mb-space-xs font-headline-md text-headline-md text-on-surface">
-              Zip Archive or Git Sync
+              Zip Archive or GitHub Import
             </h3>
             <p className="mb-space-lg font-body-md text-body-md text-on-surface-variant">
-              Upload local .zip archives securely or authenticate via GitHub to
-              scan branches directly in your CI pipeline.
+              Upload a .zip archive, or sign in with GitHub and import a branch.
             </p>
           </div>
 
@@ -48,11 +47,11 @@ export function HowItWorks() {
                   className="text-[18px] text-primary-container"
                 />
                 <span className="font-label-code-sm text-label-code-sm text-on-surface">
-                  project-build.zip
+                  Example: project.zip
                 </span>
               </div>
               <span className="font-label-code-sm text-label-code-sm text-tertiary-fixed">
-                4.2 MB
+                —
               </span>
             </div>
             <div className="flex items-center justify-between rounded bg-surface-container p-space-sm text-left">
@@ -62,11 +61,11 @@ export function HowItWorks() {
                   className="text-[18px] text-secondary"
                 />
                 <span className="font-label-code-sm text-label-code-sm text-on-surface">
-                  main • 8f3c2a1
+                  main
                 </span>
               </div>
               <span className="font-label-code-sm text-label-code-sm text-primary-container">
-                Connected
+                Example
               </span>
             </div>
           </div>
@@ -77,14 +76,14 @@ export function HowItWorks() {
           <div>
             <div className="mb-space-md flex items-center justify-between">
               <span className="font-label-code-lg text-label-code-lg font-semibold text-primary-container">
-                02 / DEEP AST SCAN
+                02 / STATIC ANALYSIS
               </span>
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-high text-primary transition-transform group-hover:scale-110">
                 <Icon name="account_tree" className="text-[20px]" />
               </div>
             </div>
             <h3 className="mb-space-xs font-headline-md text-headline-md text-on-surface">
-              Semgrep &amp; Tree-Sitter Parsers
+              Semgrep Static Analysis
             </h3>
             <p className="mb-space-lg font-body-md text-body-md text-on-surface-variant">
               Semgrep rules scan your code for injection flaws, hardcoded
@@ -94,23 +93,15 @@ export function HowItWorks() {
           </div>
 
           <div className="flex flex-col gap-space-xs rounded-lg bg-surface-container-lowest p-space-md">
-            <div className="flex items-center justify-between font-label-code-sm text-label-code-sm">
-              <span className="text-on-surface-variant">
-                AST Node Graph Analysis
-              </span>
-              <span className="text-tertiary-fixed">14,820 Nodes</span>
+            <div className="font-label-code-sm text-label-code-sm text-on-surface-variant">
+              Rule-based detection
             </div>
-            <div className="h-1.5 w-full overflow-hidden rounded-full bg-surface-container">
-              <div className="h-full w-[88%] rounded-full bg-primary-container shadow-[0_0_8px_#00f0ff]" />
+            <div className="font-label-code-sm text-label-code-sm text-on-surface-variant">
+              Runs offline in an isolated container
             </div>
-            <div className="flex flex-wrap items-center justify-between gap-space-2xs pt-space-xs text-left">
-              <span className="font-label-code-sm text-label-code-sm text-on-surface">
-                Latency: <span className="text-primary">8.4s</span>
-              </span>
-              <span className="rounded bg-tertiary-container/15 px-space-2xs py-space-3xs font-label-code-sm text-label-code-sm font-semibold text-tertiary-fixed">
-                ZERO FALSE POSITIVES
-              </span>
-            </div>
+            <span className="w-fit rounded bg-tertiary-container/15 px-space-2xs py-space-3xs font-label-code-sm text-label-code-sm font-semibold text-tertiary-fixed">
+              CWE + OWASP MAPPED
+            </span>
           </div>
         </article>
 
@@ -119,42 +110,25 @@ export function HowItWorks() {
           <div>
             <div className="mb-space-md flex items-center justify-between">
               <span className="font-label-code-lg text-label-code-lg font-semibold text-primary-container">
-                03 / 1-CLICK PATCH
+                03 / PATCH (PLANNED)
               </span>
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-high text-primary transition-transform group-hover:scale-110">
                 <Icon name="magic_button" className="text-[20px]" />
               </div>
             </div>
             <h3 className="mb-space-xs font-headline-md text-headline-md text-on-surface">
-              Autonomous PR Generation
+              Review and Patch (planned for FYP-II)
             </h3>
             <p className="mb-space-lg font-body-md text-body-md text-on-surface-variant">
-              Side-by-side diff previews let you audit fixes before applying.
-              Auto-generate pull requests and merge directly into staging.
+              Side-by-side fix previews and downloadable patched projects are
+              planned for the next phase.
             </p>
           </div>
 
           <div className="flex flex-col gap-space-xs rounded-lg bg-surface-container-lowest p-space-md">
-            <div className="flex flex-wrap items-center justify-between gap-space-2xs font-label-code-sm text-label-code-sm">
-              <span className="flex items-center gap-space-3xs font-medium text-primary">
-                <Icon
-                  name="call_merge"
-                  className="text-[15px] text-tertiary-container"
-                />
-                PR #418 Ready
-              </span>
-              <span className="font-semibold text-tertiary-fixed">
-                Verified Safe
-              </span>
-            </div>
-            <div className="flex items-center justify-between gap-space-xs rounded bg-surface-container p-space-xs text-left font-label-code-sm text-label-code-sm">
-              <span className="truncate text-on-surface-variant">
-                feat(sec): patch injection &amp; leak
-              </span>
-              <span className="whitespace-nowrap font-bold text-tertiary-fixed-dim">
-                +18 -6
-              </span>
-            </div>
+            <span className="w-fit rounded bg-tertiary-container/15 px-space-2xs py-space-3xs font-label-code-sm text-label-code-sm font-semibold text-tertiary-fixed">
+              Coming in FYP-II
+            </span>
           </div>
         </article>
       </div>

@@ -273,7 +273,7 @@ function ProgressPanel({
 
   const label =
     status === "scanning"
-      ? "Running Semgrep AST analysis"
+      ? "Running Semgrep rules"
       : status === "completed"
         ? findings > 0
           ? "Audit complete — findings ready"
@@ -313,7 +313,7 @@ function ProgressPanel({
           <div className="flex min-w-0 flex-col">
             <div className="flex flex-wrap items-center gap-space-xs">
               <span className="font-headline-sm text-headline-sm font-bold tracking-tight text-primary">
-                {percent}% Complete
+                Estimated {percent}% complete
               </span>
               <span className="font-label-code-md text-label-code-md text-outline-variant">
                 —
@@ -414,13 +414,13 @@ function ScanSandbox({ scan }: { scan: ScanDetail | null }) {
       "bg-tertiary-container/20 text-tertiary-fixed shadow-[0_0_24px_rgba(0,249,130,0.2)]";
     iconName = "verified_user";
     iconClass = "text-tertiary-fixed";
-    text = "No OWASP flaws identified";
+    text = "No findings from the active rules";
   } else if (!scanning) {
     badgeClass =
       "bg-error-container/40 text-on-error-container shadow-[0_0_24px_rgba(255,46,91,0.35)]";
     iconName = "warning";
     iconClass = "text-error";
-    text = `${findings.length} OWASP ${findings.length === 1 ? "flaw" : "flaws"} identified`;
+    text = `${findings.length} ${findings.length === 1 ? "finding" : "findings"} identified`;
   }
 
   return (
@@ -618,10 +618,8 @@ function LiveTerminal({ scan }: { scan: ScanDetail | null }) {
         </div>
         <div className="flex items-center gap-space-xs font-label-code-sm text-label-code-sm font-semibold tracking-wider text-on-surface-variant">
           <Icon name="terminal" className="text-[14px] text-primary-container" />
-          <span className="hidden sm:inline">
-            LIVE SCAN TELEMETRY — semgrep
-          </span>
-          <span className="sm:hidden">LIVE TELEMETRY</span>
+          <span className="hidden sm:inline">Scan log</span>
+          <span className="sm:hidden">Scan log</span>
         </div>
         <div className="flex items-center gap-space-2xs font-label-code-sm text-label-code-sm text-on-surface-variant">
           <span

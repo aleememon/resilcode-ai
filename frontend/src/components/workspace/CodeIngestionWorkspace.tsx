@@ -205,8 +205,7 @@ export function CodeIngestionWorkspace() {
               <>
                 <LocalUploadPanel />
                 <p className="mt-space-sm text-center font-label-code-sm text-label-code-sm text-outline">
-                  Want to import repositories or open Pull Requests? Sign in
-                  with GitHub.
+                  Want to import a GitHub repository? Sign in with GitHub.
                 </p>
               </>
             ) : null}
@@ -235,8 +234,8 @@ export function CodeIngestionWorkspace() {
                 className="shrink-0 text-[16px] text-tertiary-container"
               />
               <span>
-                Files are processed in an isolated temporary directory and
-                deleted after the scan.
+                Files are extracted to an isolated folder on the server and
+                scanned in an offline container.
               </span>
             </div>
           </div>

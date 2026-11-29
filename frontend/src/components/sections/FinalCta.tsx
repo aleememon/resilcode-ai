@@ -2,9 +2,9 @@ import { AuthCtas } from "@/components/ui/AuthCtas";
 import { Icon } from "@/components/ui/Icon";
 
 const REASSURANCE = [
-  { icon: "credit_card_off", tone: "text-tertiary-container", label: "No credit card required" },
-  { icon: "security", tone: "text-primary-container", label: "SOC2 Compliant Architecture" },
-  { icon: "task_alt", tone: "text-secondary", label: "Cancel anytime" },
+  { icon: "verified_user", tone: "text-tertiary-container", label: "Final year project" },
+  { icon: "security", tone: "text-primary-container", label: "Scans run in an offline container" },
+  { icon: "hub", tone: "text-secondary", label: "Sign in with Google or GitHub" },
 ];
 
 export function FinalCta() {
@@ -24,25 +24,26 @@ export function FinalCta() {
 
         <div className="relative mb-space-md inline-flex items-center gap-space-2xs rounded-full bg-surface-container-high px-space-md py-space-2xs font-label-code-sm text-label-code-sm uppercase tracking-wider text-primary">
           <Icon name="bolt" className="text-[15px] text-tertiary-container" />
-          Instant Synthetic Defense
+          Offline Static Analysis
         </div>
 
         <h2
           id="final-cta-title"
           className="relative mb-space-sm max-w-3xl font-headline-xl text-headline-xl-mobile tracking-tight text-on-surface md:text-headline-xl"
         >
-          Secure Your Application Before Deployment.
+          Scan Your Application Before Deployment.
         </h2>
 
         <p className="relative mb-space-2xl max-w-2xl font-body-lg text-body-lg text-on-surface-variant">
-          Audit your codebase in seconds. The free tier includes 5 repository scans per month
-          with instant AI remediation and PR generation.
+          Upload a .zip or import a GitHub branch to scan it with custom Semgrep rules.
+          Findings are mapped to CWE and OWASP categories. AI-assisted patching is planned
+          for FYP-II.
         </p>
 
         <AuthCtas
           className="relative mb-space-xl"
-          googleCaption="Instant .zip upload"
-          githubCaption="Automated PR patches"
+          googleCaption="Upload a .zip"
+          githubCaption="Import a GitHub branch"
         />
 
         <div className="relative flex flex-wrap items-center justify-center gap-space-md font-label-code-sm text-label-code-sm text-on-surface-variant">

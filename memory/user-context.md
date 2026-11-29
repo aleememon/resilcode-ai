@@ -12,17 +12,17 @@
 - **Vulnerability Categories**: Injection, Cryptographic Failures, Security Misconfigurations (OWASP A03/A05:2025)
 - **Delivery Format**: Web platform with 5-screen interface
 
-## Key Requirements from Blueprint
-1. **Code Privacy**: Local .zip processing must happen in RAM only
+## Key Requirements from Blueprint (items 2–6 planned for FYP-II)
+1. **Code Privacy**: Uploaded archives are extracted to an isolated folder and scanned in an offline container
 2. **Multi-model AI**: Parallel calls to 3 different LLMs for patch generation
 3. **Consensus Validation**: Generated fixes must be validated via Semgrep re-scan
 4. **GitHub Integration**: Automated PR creation with formatted changelog
-5. **Real-time Features**: SSE log streaming, interactive code diff
-6. **Security Posture**: Code Health Score and analytics dashboard
+5. **Planned for FYP-II**: scan log viewing and interactive code diff
+6. **Planned for FYP-II**: findings dashboard with filters
 
-## Success Criteria
+## Success Criteria (items 3 and 6 planned for FYP-II)
 - Functional web application with all 5 screens
-- Accurate vulnerability detection (minimal false positives)
+- Accurate vulnerability detection measured on a benchmark
 - Effective AI-generated patches with high consensus
 - User-friendly interface with Deep Royal Blue color theme
 - Complete end-to-end workflow from ingestion to remediation

@@ -205,8 +205,8 @@ function DashboardBar({
               style={{ width: `${progress}%` }}
             />
           </div>
-          <span className="w-9 text-right font-label-code-sm text-[11px] font-semibold text-on-surface-variant">
-            {progress}%
+          <span className="w-20 text-right font-label-code-sm text-[11px] font-semibold text-on-surface-variant">
+            estimated {progress}%
           </span>
         </div>
       </div>

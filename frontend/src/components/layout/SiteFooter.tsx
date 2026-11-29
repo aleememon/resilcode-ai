@@ -1,8 +1,5 @@
 const FOOTER_LINKS = [
-  { label: "Privacy Policy", href: "#" },
-  { label: "Terms of Service", href: "#" },
-  { label: "Security Whitepaper", href: "#" },
-  { label: "GitHub Repository", href: "#" },
+  { label: "GitHub Repository", href: "https://github.com/aleememon/resilcode-ai" },
 ];
 
 export function SiteFooter() {
@@ -16,7 +13,7 @@ export function SiteFooter() {
           <div className="flex items-center gap-space-xs rounded-full bg-surface-container-low px-space-sm py-space-2xs">
             <span className="h-2 w-2 rounded-full bg-tertiary-container shadow-[0_0_8px_rgba(0,249,130,0.8)]" />
             <span className="font-label-code-sm text-label-code-sm text-tertiary-fixed">
-              All Security Engines Operational
+              Offline Semgrep Scanner
             </span>
           </div>
 
@@ -35,13 +32,8 @@ export function SiteFooter() {
 
         <div className="flex flex-col items-center justify-between gap-space-md text-center sm:flex-row sm:text-left">
           <p className="font-body-sm text-body-sm text-outline">
-            © 2025 AegisCode AI, Inc. Autonomous Security for Modern Web Apps.
+            © 2026 ResilCode AI. Final year project.
           </p>
-          <div className="flex items-center gap-space-sm">
-            <span className="font-label-code-sm text-label-code-sm text-on-surface-variant">
-              SYNTHETIC AUDIT ENGINE v4.2.0
-            </span>
-          </div>
         </div>
       </div>
     </footer>

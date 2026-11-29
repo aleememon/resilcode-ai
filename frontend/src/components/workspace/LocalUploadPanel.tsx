@@ -167,8 +167,8 @@ export function LocalUploadPanel() {
           </div>
 
           <span className="mt-space-md font-label-code-sm text-label-code-sm text-outline">
-            .zip only, up to 150 MB. Files are processed in an isolated
-            temporary directory and deleted after the scan.
+            .zip only, up to 150 MB. Files are extracted to an isolated folder
+            on the server and scanned in an offline container.
           </span>
         </div>
 

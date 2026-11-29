@@ -250,13 +250,13 @@ export function GitHubRepoPanel({
                 Import GitHub Repository
               </h2>
               <p className="font-label-code-sm text-label-code-sm text-on-surface-variant">
-                Automated remote branch synchronization
+                Import a branch from GitHub
               </p>
             </div>
           </div>
 
           <span className="shrink-0 rounded-lg bg-surface-container-highest px-space-xs py-space-3xs font-label-code-sm text-label-code-sm font-medium text-secondary-fixed">
-            Continuous Sync
+            Branch Import
           </span>
         </div>
 

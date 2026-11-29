@@ -109,7 +109,8 @@ export function CyberDiff() {
   };
 
   return (
-    <div className="mt-space-2xl w-full overflow-hidden rounded-xl bg-surface-container-low shadow-window">
+    <>
+      <div className="mt-space-2xl w-full overflow-hidden rounded-xl bg-surface-container-low shadow-window">
       {/* Window top header bar */}
       <div className="flex flex-wrap items-center justify-between gap-space-sm bg-surface-container px-space-md py-space-sm">
         <div className="flex flex-wrap items-center gap-space-sm">
@@ -128,8 +129,11 @@ export function CyberDiff() {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-space-xs">
+          <span className="rounded bg-error/15 px-space-xs py-space-3xs font-label-code-sm text-label-code-sm text-error">
+            SIMULATED DEMO
+          </span>
           <span className="rounded bg-secondary-container/30 px-space-xs py-space-3xs font-label-code-sm text-label-code-sm text-secondary">
-            SYNTHETIC AST v4.2
+            EXAMPLE
           </span>
           <span className="rounded bg-error/15 px-space-xs py-space-3xs font-label-code-sm text-label-code-sm text-error">
             HIGH SEVERITY
@@ -146,7 +150,7 @@ export function CyberDiff() {
               <div className="flex items-center gap-space-xs">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-error" />
                 <span className="font-headline-sm text-headline-sm text-error">
-                  Vulnerable AST Source
+                  Example vulnerable source
                 </span>
               </div>
               <span className="rounded bg-error-container/40 px-space-xs py-space-3xs font-label-code-sm text-label-code-sm uppercase tracking-wider text-error">
@@ -208,11 +212,11 @@ export function CyberDiff() {
               <div className="flex items-center gap-space-xs">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-tertiary-container" />
                 <span className="font-headline-sm text-headline-sm text-tertiary-fixed">
-                  Remediated AST Model
+                  Example remediated code
                 </span>
               </div>
               <span className="rounded bg-tertiary-container/20 px-space-xs py-space-3xs font-label-code-sm text-label-code-sm uppercase tracking-wider text-tertiary-fixed">
-                [PATCH APPLIED: 1-Click Resolved]
+                [SIMULATED PATCH APPLIED]
               </span>
             </div>
 
@@ -251,8 +255,8 @@ export function CyberDiff() {
           <DiagnosticsNote
             tone="safe"
             icon="check_circle"
-            title="Semantic Integrity Guard Passed"
-            body="Validated against PostgreSQL dialect AST. Zero SQL injection surface remains. Secrets swapped with standard process env."
+            title="Simulated outcome"
+            body="In the planned system, Semgrep re-scans every patch before it is shown."
           />
         </div>
       </div>
@@ -262,7 +266,7 @@ export function CyberDiff() {
         <div className="flex items-center gap-space-xs">
           <span className="flex h-2 w-2 shrink-0 rounded-full bg-primary-container" />
           <span className="font-label-code-md text-label-code-md font-medium text-primary">
-            1-Click Patch Ready: Automatic branch{" "}
+            Simulated patch: example branch{" "}
             <code className="text-primary-container">resil/patch-cwe89-cwe798</code> created
           </span>
         </div>
@@ -288,10 +292,10 @@ export function CyberDiff() {
               )}
             />
             {verifyState === "running"
-              ? "Verifying AST..."
+              ? "Simulating..."
               : verifyState === "done"
-                ? "0 Exploit Paths Found"
-                : "Run Verification AST Test"}
+                ? "Simulated result"
+                : "Simulate verification"}
           </button>
           <button
             type="button"
@@ -310,13 +314,18 @@ export function CyberDiff() {
               className={cn("text-[16px]", patchState === "running" && "animate-pulse")}
             />
             {patchState === "running"
-              ? "Dispatching PR..."
+              ? "Simulating..."
               : patchState === "done"
-                ? "Pull Request #419 Merged!"
-                : "Apply Remediation to Pull Request"}
+                ? "Simulated PR result"
+                : "Simulate: open pull request"}
           </button>
         </div>
       </div>
     </div>
+      <p className="mt-space-xs text-center font-label-code-sm text-label-code-sm text-outline">
+        Simulated demo. Scanning is live in the app; patch generation and pull requests are
+        planned for FYP-II.
+      </p>
+    </>
   );
 }

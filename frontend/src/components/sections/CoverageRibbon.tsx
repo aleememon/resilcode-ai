@@ -1,13 +1,13 @@
 import { Icon } from "@/components/ui/Icon";
 
 const COVERAGE = [
-  { emoji: "🔑", label: "Hardcoded Secrets (API Keys, JWTs)" },
-  { emoji: "💉", label: "SQL & NoSQL Injection" },
-  { emoji: "⚡", label: "Cross-Site Scripting (XSS)" },
-  { emoji: "🚪", label: "Broken Access Control (BOLA/IDOR)" },
-  { emoji: "🌐", label: "Insecure CORS & CSP Headers" },
-  { emoji: "📦", label: "Vulnerable Dependencies (CVEs)" },
-  { emoji: "🛡️", label: "Server-Side Request Forgery (SSRF)" },
+  { emoji: "🔑", label: "Hardcoded Secrets and JWT Keys" },
+  { emoji: "💉", label: "SQL Injection" },
+  { emoji: "⚡", label: "Command and Code Injection" },
+  { emoji: "📦", label: "Unsafe Deserialization" },
+  { emoji: "🛡️", label: "Cross-Site Scripting (XSS)" },
+  { emoji: "🔒", label: "Weak Hashing and Encryption" },
+  { emoji: "🌐", label: "Insecure CORS, Cookies and TLS Settings" },
 ];
 
 export function CoverageRibbon() {
@@ -24,7 +24,7 @@ export function CoverageRibbon() {
             id="coverage-title"
             className="font-label-code-md text-label-code-md uppercase tracking-wider text-on-surface-variant"
           >
-            Continuous Security Coverage &amp; AST Ruleset Engine
+            Semgrep Rule Coverage
           </h2>
         </div>
 
@@ -42,8 +42,7 @@ export function CoverageRibbon() {
         </div>
 
         <p className="mt-space-sm max-w-3xl text-center font-body-sm text-body-sm text-outline">
-          Synced in real-time with the OWASP Top 2025 Application Security
-          standards and Common Weakness Enumerations (CWE).
+          Rules are mapped to OWASP Top 10 (2021) and CWE identifiers.
         </p>
       </div>
     </section>

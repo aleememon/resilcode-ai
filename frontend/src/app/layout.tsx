@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ResilCode AI — Automated Security & 1-Click Repair for AI-Generated Code",
+  title: "ResilCode AI — Automated Security Scanning for AI-Generated Code",
   description:
-    "Scan React, Next.js, Express, and Python apps for OWASP vulnerabilities. Detect hardcoded secrets, injection vectors, and broken access controls—then patch them instantly with synthetic precision.",
+    "Scan JavaScript, TypeScript, React, Express, and Python projects with custom Semgrep rules. Findings include CWE and OWASP categories. AI-assisted patching is in development.",
   applicationName: "ResilCode AI",
   keywords: [
     "application security",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ResilCode AI — Security for AI-Generated Code",
     description:
-      "Automated security and 1-click repair for vibe-coded web apps. OWASP coverage with AST + LLM precision.",
+      "Automated security scanning for .zip uploads and GitHub branches. OWASP and CWE mapping with AI-assisted patching in development.",
     type: "website",
     siteName: "ResilCode AI",
   },

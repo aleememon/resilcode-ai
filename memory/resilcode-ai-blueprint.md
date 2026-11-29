@@ -1,7 +1,7 @@
 # ResilCode AI - Final Year Project Technical Blueprint
 
 ## Project Overview
-ResilCode AI is an automated, AI-powered web security platform engineered for modern full-stack developers and "vibe coders." Aligned with Industry 5.0 principles (Resilience and Human-Centricity), it bridges the gap between enterprise-grade SAST platforms and CLI-only scanners.
+ResilCode AI is an automated web security platform for full-stack developers and "vibe coders." It uses deterministic, rule-based static analysis (Semgrep) in an offline container.
 
 ## Target Vulnerability Categories
 - **Injection (A03/A05:2025)**: SQL injection, dynamic string concatenation in queries, command injection
@@ -25,11 +25,11 @@ ResilCode AI is an automated, AI-powered web security platform engineered for mo
 - **Runtime**: Node.js (v18+), Express.js / Next.js API Routes
 - **Database**: PostgreSQL, Drizzle ORM / Prisma
 - **Task Queue**: BullMQ, Redis / Inngest
-- **Static Analysis**: Semgrep CLI (AST Analysis)
+- **Static Analysis**: Semgrep CLI with a custom local rule set
 
 ### AI/ML
 - **SDK**: Vercel AI SDK (ai package)
-- **Model Orchestration**: OpenAI GPT-4o, Anthropic Claude 3.5 Sonnet, Google Gemini 1.5 Pro
+- **Model Orchestration**: Models to be selected at the start of FYP-II
 
 ### Git & Deployment
 - **GitHub SDK**: Octokit (GitHub REST SDK)
@@ -43,7 +43,7 @@ ResilCode AI is an automated, AI-powered web security platform engineered for mo
 
 ### Screen 1: Landing Page & Product Showcase
 - Header & Navigation with branding
-- Hero Section: Automated vulnerability detection + 1-click multi-model remediation
+- Hero Section: Automated vulnerability detection; AI-assisted patching planned for FYP-II
 - Feature Grid with 5 key feature cards
 
 ### Screen 2: Authentication Modal
@@ -56,26 +56,26 @@ ResilCode AI is an automated, AI-powered web security platform engineered for mo
 - GitHub Repository Selector with search and branch selection
 
 ### Screen 4: Active Scan Execution & Interactive Diff
-- Execution Progress Bar (Ingestion → Semgrep → AI Generation → Consensus)
-- Live Terminal Log Feed via SSE
+- Execution Progress Bar (Ingestion → Semgrep → review)
+- Scan log built from polled scan status (streamed logs planned for FYP-II)
 - Interactive Code Diff Editor (Monaco side-by-side)
 - Consensus Badge Header
 - Action Footer: Download patched .zip or Open GitHub PR
 
-### Screen 5: Security Posture Dashboard
-- Code Health Gauge (radial progress)
-- Analytics Charts (Recharts): vulnerability distribution
-- Scan History Table: filterable list of previous scans
+### Screen 5: Findings Dashboard (built) / Security Posture (planned for FYP-II)
+- Findings list with category and severity filters
+- File count and warnings shown for each scan
+- Filters for category and severity (built); scan history planned for FYP-II
 
 ## End-to-End Workflow (5 Steps)
 
 1. **INGESTION LAYER**: User drops .zip archive OR selects GitHub repository
-2. **DETERMINISTIC AST SCAN**: Semgrep CLI parses AST for JS/TS and Python
-3. **MULTI-MODEL PARALLEL GENERATION**: Vercel AI SDK dispatches to 3 LLMs via Promise.all()
+2. **DETERMINISTIC SCAN**: Semgrep CLI runs 34 custom rules on JS/TS and Python
+3. **AI PATCH GENERATION (planned for FYP-II)**: Vercel AI SDK dispatches to selected models
 4. **CONSENSUS & TRIAGE LAYER**: 
-   - Step A: Re-scan patches with Semgrep AST parser
+   - Step A: Re-scan patches with Semgrep
    - Step B: Evaluator LLM (Judge) scores surviving patches
-5. **INTERACTIVE DIFF & DELIVERY**: User reviews diff, chooses download .zip or opens GitHub PR
+5. **INTERACTIVE DIFF & DELIVERY (planned for FYP-II)**: User reviews diff, downloads .zip or opens GitHub PR
 
 ## Project Milestones (10% Increments)
 
@@ -87,16 +87,16 @@ ResilCode AI is an automated, AI-powered web security platform engineered for mo
 | 4 | 40% | Deterministic AST Scanning Engine: Semgrep CLI integration with custom rulesets |
 | 5 | 50% | Multi-Model Parallel Generation Engine: AST prompt wrappers, Vercel AI SDK parallel calls |
 | 6 | 60% | Consensus Evaluation Layer (LLM-as-a-Judge): automated triage pipeline with Semgrep re-scan |
-| 7 | 70% | Real-Time Logs & Code Diff Viewer: SSE log streaming, Monaco diff viewer |
-| 8 | 80% | In-Memory Repacking & Local Export: line splicing modules, compressible .zip exports |
+| 7 | 70% | Scan Log & Code Diff Viewer (planned): polled log, Monaco diff viewer |
+| 8 | 80% | Patched Export (planned): line splicing modules, compressible .zip exports |
 | 9 | 90% | Automated GitHub Pull Request Pipeline: Octokit workflows for branching, committing, PR creation |
 | 10 | 100% | Posture Dashboard & Final System Polish: Security Posture Dashboard, Deep Royal Blue styling |
 
 ## Key Features Summary
-- Zero false-positive static analysis (Semgrep AST)
-- Multi-model consensus patching (3 LLMs)
-- Local .zip privacy (RAM buffer only, no disk writes)
-- GitHub PR automation with formatted changelog
-- Real-time log streaming via SSE
-- Interactive side-by-side code diff visualization
-- Code Health Score analytics
+- Deterministic, rule-based static analysis (Semgrep); detection and false-positive rates are measured on a benchmark
+- Multi-model consensus patching — planned for FYP-II
+- Local .zip extraction to an isolated folder; automatic deletion is planned
+- GitHub PR automation with formatted changelog — planned for FYP-II
+- Streamed log viewing via SSE — planned for FYP-II
+- Interactive side-by-side code diff visualization — planned for FYP-II
+- Findings dashboard with filters (built); posture analytics planned for FYP-II

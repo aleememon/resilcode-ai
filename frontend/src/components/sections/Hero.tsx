@@ -3,9 +3,9 @@ import { CyberDiff } from "@/components/ui/CyberDiff";
 import { Icon } from "@/components/ui/Icon";
 
 const TRUST_BADGES = [
-  { icon: "verified_user", tone: "text-tertiary-container", label: "SOC2 Type II in progress" },
-  { icon: "lock_reset", tone: "text-primary-container", label: "Zero-Code Stored Guarantee" },
-  { icon: "bolt", tone: "text-secondary", label: "Under 12s scan latency" },
+  { icon: "security", tone: "text-tertiary-container", label: "Scans run in an offline container" },
+  { icon: "terminal", tone: "text-primary-container", label: "Custom Semgrep rule set" },
+  { icon: "verified", tone: "text-secondary", label: "Mapped to CWE and OWASP Top 10 (2021)" },
 ];
 
 export function Hero() {
@@ -32,12 +32,6 @@ export function Hero() {
           <span className="font-label-code-sm text-label-code-sm uppercase tracking-wide text-primary-fixed">
             Security for Vibe-Coded Web Apps
           </span>
-          <span aria-hidden="true" className="font-label-code-sm text-label-code-sm text-on-surface-variant">
-            •
-          </span>
-          <span className="font-label-code-sm text-label-code-sm text-on-surface-variant">
-            v4.2 Synthetic Engine
-          </span>
         </div>
 
         {/* Main headline */}
@@ -45,16 +39,17 @@ export function Hero() {
           id="hero-title"
           className="mb-space-md max-w-5xl font-display-hero text-display-hero-mobile tracking-tight text-on-surface md:text-display-hero"
         >
-          Automated Security &amp;{" "}
-          <span className="text-gradient-cyan">1-Click Repair</span> for{" "}
+          Automated Security{" "}
+          <span className="text-gradient-cyan">Scanning</span> for{" "}
           <span className="text-gradient-purple">AI-Generated Code</span>.
         </h1>
 
         {/* Subheadline */}
         <p className="mb-space-2xl max-w-3xl font-body-lg text-body-lg text-on-surface-variant">
-          Scan React, Next.js, Express, and Python apps for OWASP vulnerabilities. Detect
-          hardcoded secrets, injection vectors, and broken access controls—then patch them
-          instantly with synthetic precision.
+          Scan JavaScript, TypeScript, React, Express, and Python projects for injection
+          flaws, hardcoded secrets, weak cryptography, XSS, and insecure configuration.
+          Every finding is mapped to a CWE and OWASP category. AI-assisted patching is in
+          development.
         </p>
 
         <AuthCtas className="mb-space-xl" />
