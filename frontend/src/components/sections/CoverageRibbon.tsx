@@ -42,8 +42,8 @@ export function CoverageRibbon() {
         </div>
 
         <p className="mt-space-sm max-w-3xl text-center font-body-sm text-body-sm text-outline">
-          Synced in real-time with latest 2024-2025 OWASP Application Security standards and
-          Common Weakness Enumerations (CWE).
+          Synced in real-time with the OWASP Top 2025 Application Security
+          standards and Common Weakness Enumerations (CWE).
         </p>
       </div>
     </section>
