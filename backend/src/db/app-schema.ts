@@ -34,7 +34,7 @@ export const findings = pgTable(
     ruleId: text("rule_id").notNull(), // e.g. "sql-injection"
     category: text("category").notNull(), // injection, secrets, weak-crypto, xss, misconfiguration
     cwe: text("cwe"), // e.g. "CWE-89"
-    owasp: text("owasp"), // e.g. "A03:2021"
+    owasp: text("owasp"), // e.g. "A05:2025" (OWASP Top 10:2025)
     severity: text("severity").notNull(), // Semgrep's value: ERROR | WARNING | INFO
     confidence: text("confidence"), // HIGH | MEDIUM | LOW, from the rule metadata
     filePath: text("file_path").notNull(), // relative to the project root

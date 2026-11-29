@@ -36,7 +36,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-89
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: py-command-injection
@@ -72,7 +72,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-78
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: py-code-injection-eval
@@ -104,7 +104,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-95
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: py-unsafe-deserialization
@@ -142,7 +142,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-502
-      owasp: A08:2021
+      owasp: A08:2025
       confidence: HIGH
 
   - id: py-insecure-yaml-load
@@ -165,7 +165,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-502
-      owasp: A08:2021
+      owasp: A08:2025
       confidence: HIGH
 
   - id: py-hardcoded-secret-assignment
@@ -191,7 +191,7 @@ rules:
     metadata:
       category: secrets
       cwe: CWE-798
-      owasp: A07:2021
+      owasp: A07:2025
       confidence: MEDIUM
 
   - id: py-hardcoded-jwt-secret
@@ -208,7 +208,7 @@ rules:
     metadata:
       category: secrets
       cwe: CWE-798
-      owasp: A07:2021
+      owasp: A07:2025
       confidence: HIGH
 
   - id: py-jwt-verification-disabled
@@ -225,7 +225,7 @@ rules:
     metadata:
       category: secrets
       cwe: CWE-347
-      owasp: A02:2021
+      owasp: A04:2025
       confidence: HIGH
 
   - id: py-weak-hash-algorithm
@@ -252,7 +252,7 @@ rules:
     metadata:
       category: weak-crypto
       cwe: CWE-328
-      owasp: A02:2021
+      owasp: A04:2025
       confidence: MEDIUM
 
   - id: py-weak-cipher-algorithm
@@ -281,7 +281,7 @@ rules:
     metadata:
       category: weak-crypto
       cwe: CWE-327
-      owasp: A02:2021
+      owasp: A04:2025
       confidence: HIGH
 
   - id: py-insecure-random-token
@@ -302,7 +302,7 @@ rules:
     metadata:
       category: weak-crypto
       cwe: CWE-338
-      owasp: A02:2021
+      owasp: A04:2025
       confidence: MEDIUM
 
   - id: py-debug-enabled
@@ -319,7 +319,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-489
-      owasp: A05:2021
+      owasp: A02:2025
       confidence: HIGH
 
   - id: py-tls-verification-disabled
@@ -340,7 +340,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-295
-      owasp: A02:2021
+      owasp: A04:2025
       confidence: HIGH
 
   - id: py-cors-allows-any-origin
@@ -361,7 +361,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-942
-      owasp: A05:2021
+      owasp: A02:2025
       confidence: HIGH
 
   - id: py-insecure-cookie-flags
@@ -384,7 +384,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-1004
-      owasp: A05:2021
+      owasp: A02:2025
       confidence: MEDIUM
 
   - id: py-ssti-render-template-string
@@ -412,7 +412,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-1336
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: py-xss-unescaped-response
@@ -452,5 +452,5 @@ rules:
     metadata:
       category: xss
       cwe: CWE-79
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH

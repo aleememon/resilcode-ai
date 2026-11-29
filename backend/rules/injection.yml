@@ -24,7 +24,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-89
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: command-injection
@@ -53,7 +53,7 @@ rules:
     metadata:
       category: injection
       cwe: CWE-78
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: code-injection-eval
@@ -78,5 +78,5 @@ rules:
     metadata:
       category: injection
       cwe: CWE-95
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH

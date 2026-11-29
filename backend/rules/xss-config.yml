@@ -18,7 +18,7 @@ rules:
     metadata:
       category: xss
       cwe: CWE-79
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: MEDIUM
 
   - id: dom-xss-url-to-html
@@ -49,7 +49,7 @@ rules:
     metadata:
       category: xss
       cwe: CWE-79
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: HIGH
 
   - id: reflected-xss-express
@@ -76,7 +76,7 @@ rules:
     metadata:
       category: xss
       cwe: CWE-79
-      owasp: A03:2021
+      owasp: A05:2025
       confidence: MEDIUM
 
   - id: cors-allows-any-origin
@@ -94,7 +94,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-942
-      owasp: A05:2021
+      owasp: A02:2025
       confidence: HIGH
 
   - id: insecure-cookie-flags
@@ -116,7 +116,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-1004
-      owasp: A05:2021
+      owasp: A02:2025
       confidence: MEDIUM
 
   - id: tls-verification-disabled
@@ -132,7 +132,7 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-295
-      owasp: A02:2021
+      owasp: A04:2025
       confidence: HIGH
 
   - id: compose-privileged-container
@@ -147,5 +147,5 @@ rules:
     metadata:
       category: misconfiguration
       cwe: CWE-250
-      owasp: A05:2021
+      owasp: A02:2025
       confidence: HIGH
